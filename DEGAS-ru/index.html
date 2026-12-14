@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Небольшой сайт об Эдгаре Дега — французском художнике, известном картинами о балеринах и повседневной жизни." />
+  <title>Эдгар Дега | Искусство и движение</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-small">Искусство</span>
+        <span class="brand-main">Эдгар Дега</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a class="nav-link active" href="index.html">Главная</a>
+        <a class="nav-link" href="about.html">О художнике</a>
+        <a class="nav-link" href="gallery.html">Галерея</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Париж, Франция • 1834 — 1917</p>
+          <h1 class="hero-title">Движение,<br><span class="hero-title-accent">запечатлённое.</span></h1>
+          <p class="hero-lead">
+            Эдгар Дега находил красоту в репетиционных залах, тихих жестах и мимолётных моментах — превращая обычную жизнь в искусство.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="gallery.html">Смотреть галерею</a>
+            <a class="btn btn-secondary" href="about.html">История художника</a>
+          </div>
+          <div class="hero-note">
+            <span class="hero-note-line"></span>
+            <p>Художник • Рисовальщик • Скульптор</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg?width=1200" alt="Урок танца, Эдгар Дега" fetchpriority="high" />
+          </div>
+          <p class="hero-caption"><em>Урок танца</em>, ок. 1871–1874</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section section-paper">
+      <div class="container intro-layout">
+        <div class="intro-image reveal-left">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Dancers_at_the_Barre_-_Google_Art_Project.jpg?width=900" alt="Танцовщицы у станка, Эдгар Дега" loading="lazy" />
+        </div>
+        <div class="intro-content reveal-right">
+          <p class="eyebrow eyebrow-dark">Художник</p>
+          <h2 class="section-title">Мастер настоящих<br>моментов</h2>
+          <p class="section-text">
+            Эдгар Дега был известным французским художником и одним из самых значимых мастеров XIX века. Особенно он прославился картинами с балеринами, но также изображал лошадей, людей и сцены повседневной жизни.
+          </p>
+          <p class="section-text">
+            Его работы особенные тем, что он умел показывать движение и эмоции в естественных, неподдельных моментах.
+          </p>
+          <a class="text-link" href="about.html">Узнать больше о Дега <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured works -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark">Избранные работы</p>
+            <h2 class="section-title">Красота в движении</h2>
+          </div>
+          <p class="section-head-text">Несколько известных работ, в которых видна любовь Дега к танцу, цвету и обычной жизни.</p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card reveal delay-1">
+            <a class="work-card-link" href="gallery.html">
+              <div class="work-card-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg?width=900" alt="Урок танца, Эдгар Дега" loading="lazy" />
+              </div>
+              <div class="work-card-body">
+                <p class="work-card-meta">ок. 1871–1874 • Холст, масло</p>
+                <h3 class="work-card-title">Урок танца</h3>
+                <p class="work-card-desc">Сцена в репетиционном зале, где юные балерины занимаются под присмотром учителя.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card reveal delay-2">
+            <a class="work-card-link" href="gallery.html">
+              <div class="work-card-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_The_Dance_Class.jpg?width=900" alt="Класс танца, Эдгар Дега" loading="lazy" />
+              </div>
+              <div class="work-card-body">
+                <p class="work-card-meta">1874 • Холст, масло</p>
+                <h3 class="work-card-title">Класс танца</h3>
+                <p class="work-card-desc">Тихий момент в студии: танцовщицы отдыхают, ждут и поправляют свои позы.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card reveal delay-3">
+            <a class="work-card-link" href="gallery.html">
+              <div class="work-card-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Ballet_(L'Étoile).jpg?width=900" alt="Звезда (L'Étoile), Эдгар Дега" loading="lazy" />
+              </div>
+              <div class="work-card-body">
+                <p class="work-card-meta">ок. 1876–1877 • Пастель</p>
+                <h3 class="work-card-title">Звезда (L'Étoile)</h3>
+                <p class="work-card-desc">Балерина на сцене в грациозном мгновении света, движения и выступления.</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="section quote-band">
+      <div class="container quote-layout">
+       <!--<p class="quote-mark">“</p>--> 
+        <div class="quote-content">
+          <blockquote class="quote-text">
+            Он хотел показать не только красивые выступления, но и обычные моменты из жизни танцоров.
+          </blockquote>
+          <p class="quote-source">О Дега и его балеринах</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <p class="footer-brand">Эдгар Дега</p>
+        <p class="footer-text">Небольшой образовательный сайт о жизни и творчестве Эдгара Дега.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-label">Страницы</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О художнике</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <p class="footer-label">Примечание</p>
+        <p class="footer-text">Изображения: Wikimedia Commons, общественное достояние.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Сайт о Дега. Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

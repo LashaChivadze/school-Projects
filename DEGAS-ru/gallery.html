@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Галерея известных работ Эдгара Дега." />
+  <title>Галерея | Эдгар Дега</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-small">Искусство</span>
+        <span class="brand-main">Эдгар Дега</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="about.html">О художнике</a>
+        <a class="nav-link active" href="gallery.html">Галерея</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page intro -->
+    <section class="page-hero page-hero-compact">
+      <div class="container page-hero-layout">
+        <div class="page-hero-copy reveal">
+          <p class="eyebrow eyebrow-dark">Галерея</p>
+          <h1 class="page-title">Работы<br>Эдгара Дега</h1>
+          <p class="page-lead">
+            Небольшая подборка известных работ: танцовщицы, репетиции и сцены из повседневной жизни. Нажмите на картину, чтобы открыть её крупнее.
+          </p>
+        </div>
+        <div class="page-hero-aside reveal delay-2">
+          <p class="gallery-aside-note">Изображения из Wikimedia Commons (общественное достояние).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section-paper">
+      <div class="container">
+        <div class="gallery-grid">
+          <button class="gallery-item reveal delay-1" data-index="0" aria-label="Открыть картину Урок танца">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg?width=900" alt="Урок танца, Эдгар Дега" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-title">Урок танца</span>
+              <span class="gallery-year">ок. 1871–1874</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-2" data-index="1" aria-label="Открыть картину Класс танца">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_The_Dance_Class.jpg?width=900" alt="Класс танца, Эдгар Дега" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-title">Класс танца</span>
+              <span class="gallery-year">1874</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-3" data-index="2" aria-label="Открыть картину Звезда">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Ballet_(L'Étoile).jpg?width=900" alt="Звезда (L'Étoile), Эдгар Дега" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-title">Звезда (L'Étoile)</span>
+              <span class="gallery-year">ок. 1876–1877</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-1" data-index="3" aria-label="Открыть картину Танцовщицы у станка">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Dancers_at_the_Barre_-_Google_Art_Project.jpg?width=900" alt="Танцовщицы у станка, Эдгар Дега" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-title">Танцовщицы у станка</span>
+              <span class="gallery-year">ок. 1888</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-2" data-index="4" aria-label="Открыть картину Голубые танцовщицы">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Germain_Hilaire_Degas_076.jpg?width=900" alt="Голубые танцовщицы, Эдгар Дега" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-title">Голубые танцовщицы</span>
+              <span class="gallery-year">ок. 1897</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-3" data-index="5" aria-label="Открыть картину Репетиция балета на сцене">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Germain_Hilaire_Degas_033.jpg?width=900" alt="Репетиция балета на сцене, Эдгар Дега" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-title">Репетиция балета на сцене</span>
+              <span class="gallery-year">ок. 1874</span>
+            </div>
+          </button>
+        </div>
+
+        <p class="gallery-source">
+          Источник: <a class="inline-link" href="https://commons.wikimedia.org/wiki/Category:Paintings_by_Edgar_Degas" target="_blank" rel="noopener noreferrer">Wikimedia Commons — картины Эдгара Дега</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр картины">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-panel">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть просмотр">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Предыдущая картина">&#10094;</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <span id="lightbox-title" class="lightbox-title"></span>
+          <span id="lightbox-info" class="lightbox-info"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Следующая картина">&#10095;</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <p class="footer-brand">Эдгар Дега</p>
+        <p class="footer-text">Небольшой образовательный сайт о жизни и творчестве Эдгара Дега.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-label">Страницы</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О художнике</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <p class="footer-label">Примечание</p>
+        <p class="footer-text">Изображения: Wikimedia Commons, общественное достояние.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Сайт о Дега. Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
