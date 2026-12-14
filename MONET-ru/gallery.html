@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Галерея известных картин Клода Моне." />
+  <title>Галерея | Клод Моне</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body class="page-inner">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Клод Моне</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="about.html">О художнике</a>
+        <a class="nav-link active" href="gallery.html">Галерея</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page hero -->
+    <section class="page-hero page-hero-gallery">
+      <div class="container page-hero-grid">
+        <div class="page-hero-copy reveal">
+          <p class="eyebrow eyebrow-green">Галерея</p>
+          <h1 class="page-title">Мгновения<br>света</h1>
+          <p class="page-lead">
+            Небольшая подборка картин Моне — от рассветной гавани до тихих садов и кувшинок. Нажмите на картину, чтобы открыть её крупнее.
+          </p>
+        </div>
+        <div class="page-hero-side reveal delay-2">
+          <p class="gallery-note-top">Изображения из Wikimedia Commons (общественное достояние).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section-mist gallery-section">
+      <div class="container">
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" data-index="0" aria-label="Открыть картину Впечатление. Восход солнца">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Impression%2C_soleil_levant.jpg?width=900" alt="Впечатление. Восход солнца, Клод Моне" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-name">Впечатление. Восход солнца</span>
+              <span class="gallery-date">1872</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-1" data-index="1" aria-label="Открыть картину Дама с зонтиком">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_023.jpg?width=900" alt="Дама с зонтиком, Клод Моне" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-name">Дама с зонтиком</span>
+              <span class="gallery-date">1875</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-2" data-index="2" aria-label="Открыть картину Кувшинки">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg?width=900" alt="Кувшинки, Клод Моне" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-name">Кувшинки</span>
+              <span class="gallery-date">1906</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal" data-index="3" aria-label="Открыть картину Пруд с кувшинками">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Water-Lily_Pond_1900_Claude_Monet_Boston_MFA.jpg?width=900" alt="Пруд с кувшинками, Клод Моне" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-name">Пруд с кувшинками</span>
+              <span class="gallery-date">ок. 1900</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-1" data-index="4" aria-label="Открыть картину Сад художника в Живерни">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_044.jpg?width=900" alt="Сад художника в Живерни, Клод Моне" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-name">Сад художника в Живерни</span>
+              <span class="gallery-date">ок. 1900</span>
+            </div>
+          </button>
+
+          <button class="gallery-item reveal delay-2" data-index="5" aria-label="Открыть картину Сан-Джорджо Маджоре в сумерках">
+            <div class="gallery-media">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Saint-Georges_majeur_au_crépuscule.jpg?width=900" alt="Сан-Джорджо Маджоре в сумерках, Клод Моне" loading="lazy" />
+            </div>
+            <div class="gallery-meta">
+              <span class="gallery-name">Сан-Джорджо Маджоре в сумерках</span>
+              <span class="gallery-date">1908</span>
+            </div>
+          </button>
+        </div>
+
+        <p class="gallery-source reveal">
+          Источник: <a class="inline-link" href="https://commons.wikimedia.org/wiki/Category:Paintings_by_Claude_Monet" target="_blank" rel="noopener noreferrer">Wikimedia Commons — картины Клода Моне</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр картины">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-panel">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть просмотр">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Предыдущая картина">&#10094;</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <span id="lightbox-title" class="lightbox-title"></span>
+          <span id="lightbox-info" class="lightbox-info"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Следующая картина">&#10095;</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <p class="footer-brand">Клод Моне</p>
+        <p class="footer-tagline">Небольшой образовательный сайт об импрессионизме, свете и красоте природы.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Страницы</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О художнике</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Источник</p>
+        <p class="footer-note">Картины и изображения: Wikimedia Commons (общественное достояние).</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Сайт о Моне. Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

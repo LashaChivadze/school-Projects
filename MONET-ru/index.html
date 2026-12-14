@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Небольшой сайт о Клоде Моне — французском художнике и одном из основателей импрессионизма." />
+  <title>Клод Моне | Свет и природа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Клод Моне</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a class="nav-link active" href="index.html">Главная</a>
+        <a class="nav-link" href="about.html">О художнике</a>
+        <a class="nav-link" href="gallery.html">Галерея</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Impression%2C_soleil_levant.jpg?width=1600" alt="Впечатление. Восход солнца, Клод Моне, 1872" fetchpriority="high" />
+      </div>
+      <div class="hero-scrim"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow hero-anim">1840 — 1926 · Париж, Франция</p>
+        <h1 class="hero-title hero-anim">Свет,<br>запечатлённый<br><span class="hero-soft">в цвете.</span></h1>
+        <p class="hero-text hero-anim">
+          Клод Моне видел то, мимо чего проходили другие — мерцание воды, перемену света и тихую красоту одного мгновения.
+        </p>
+        <div class="hero-actions hero-anim">
+          <a class="btn btn-primary" href="gallery.html">Смотреть галерею</a>
+          <a class="btn btn-ghost" href="about.html">О Моне</a>
+        </div>
+      </div>
+      <div class="hero-caption">
+        <span class="hero-caption-line"></span>
+        <span>Впечатление. Восход солнца (1872)</span>
+      </div>
+    </section>
+
+    <!-- Intro feature -->
+    <section class="section intro">
+      <div class="container intro-grid">
+        <div class="intro-media reveal">
+          <div class="intro-frame">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_023.jpg?width=1000" alt="Дама с зонтиком, Клод Моне" loading="lazy" />
+          </div>
+          <p class="image-caption">Дама с зонтиком, 1875</p>
+        </div>
+        <div class="intro-content reveal delay-2">
+          <p class="eyebrow eyebrow-green">Художник</p>
+          <h2 class="section-title">Рисуя<br><em>ощущение</em> момента</h2>
+          <p class="body-text">
+            Клод Моне был известным французским художником и одним из основателей импрессионизма. Он любил изображать природу, сады, реки и пейзажи — не только такими, какими они выглядели, но и такими, какими они чувствовались в меняющемся свете.
+          </p>
+          <p class="body-text">
+            Яркими красками и быстрыми мазками он превращал обычные сцены в живые, светлые и незабываемые картины.
+          </p>
+          <div class="intro-stats">
+            <div class="stat">
+              <span class="stat-num">1840</span>
+              <span class="stat-label">Родился в Париже</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">250+</span>
+              <span class="stat-label">Картин с кувшинками</span>
+            </div>
+          </div>
+          <a class="text-link" href="about.html">Читать о Моне <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured artworks -->
+    <section class="section section-mist">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-green">Избранные работы</p>
+            <h2 class="section-title">Природа в каждом<br>мазке кисти</h2>
+          </div>
+          <a class="text-link text-link-desktop" href="gallery.html">Все работы <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="feature-list">
+          <article class="feature-card reveal">
+            <a class="feature-card-link" href="gallery.html">
+              <div class="feature-card-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Impression%2C_soleil_levant.jpg?width=1000" alt="Впечатление. Восход солнца, Клод Моне" loading="lazy" />
+              </div>
+              <div class="feature-card-body">
+                <p class="feature-card-meta">1872 · Холст, масло</p>
+                <h3 class="feature-card-title">Впечатление. Восход солнца</h3>
+                <p class="feature-card-text">Картина, давшая название импрессионизму — туманный рассвет над гаванью Гавра.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="feature-card reveal delay-1">
+            <a class="feature-card-link" href="gallery.html">
+              <div class="feature-card-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg?width=1000" alt="Кувшинки, Клод Моне" loading="lazy" />
+              </div>
+              <div class="feature-card-body">
+                <p class="feature-card-meta">1906 · Холст, масло</p>
+                <h3 class="feature-card-title">Кувшинки</h3>
+                <p class="feature-card-text">Спокойный взгляд на пруд в саду Моне, где вода, свет и цветы сливаются воедино.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="feature-card reveal delay-2">
+            <a class="feature-card-link" href="gallery.html">
+              <div class="feature-card-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_044.jpg?width=1000" alt="Сад художника в Живерни, Клод Моне" loading="lazy" />
+              </div>
+              <div class="feature-card-body">
+                <p class="feature-card-meta">1900 · Холст, масло</p>
+                <h3 class="feature-card-title">Сад художника в Живерни</h3>
+                <p class="feature-card-text">Ряды цветущих ирисов — воспевание сада, который Моне создал сам и любил рисовать.</p>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <div class="mobile-link reveal">
+          <a class="text-link" href="gallery.html">Все работы <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Immersive quote/banner -->
+    <section class="quote-banner">
+      <div class="quote-banner-media">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies%2C_1917-1919.JPG?width=1600" alt="Кувшинки, Клод Моне, 1917–1919" loading="lazy" />
+      </div>
+      <div class="quote-banner-overlay"></div>
+      <div class="container quote-banner-inner reveal">
+        <p class="eyebrow">Вдохновение на века</p>
+        <blockquote class="quote-banner-text">
+          Даже самые простые моменты природы могут быть очень красивыми.
+        </blockquote>
+        <p class="quote-banner-source">Дух искусства Моне</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <p class="footer-brand">Клод Моне</p>
+        <p class="footer-tagline">Небольшой образовательный сайт об импрессионизме, свете и красоте природы.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Страницы</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О художнике</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Источник</p>
+        <p class="footer-note">Картины и изображения: Wikimedia Commons (общественное достояние).</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Сайт о Моне. Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
